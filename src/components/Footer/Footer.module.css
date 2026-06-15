@@ -1,7 +1,15 @@
 .footer {
   text-align: center;
-  padding: 20px;
-  background-color: #282c34;
+  padding: 3rem 2rem;
+  background: var(--gradient-primary);
   color: white;
-  margin-top: 40px;
+  margin-top: 4rem;
+  font-weight: 500;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
 }
