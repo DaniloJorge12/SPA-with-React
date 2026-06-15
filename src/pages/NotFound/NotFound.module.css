@@ -3,26 +3,65 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 60vh;
+  height: 70vh;
   text-align: center;
+  animation: fadeIn 0.6s ease;
+  padding: 2rem;
 }
 
 .errorWrapper h1 {
   font-size: 5rem;
-  margin: 0;
-  color: #ff4757;
+  margin: 0 0 1rem 0;
+  background: linear-gradient(135deg, var(--danger) 0%, #dc2626 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: bounce 1s ease-in-out infinite;
 }
 
-.backButton {
-  margin-top: 20px;
-  padding: 10px 20px;
-  background-color: #282c34;
+.errorWrapper p {
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-bottom: 2rem;
+  max-width: 400px;
+}
+
+.errorWrapper a {
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background: var(--gradient-primary);
   color: white;
   text-decoration: none;
-  border-radius: 5px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: var(--shadow);
+  display: inline-block;
 }
 
-.backButton:hover {
-  background-color: #61dafb;
-  color: #282c34;
+.errorWrapper a:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
